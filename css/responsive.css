@@ -1,0 +1,126 @@
+/* ===== responsive.css – Media Queries ===== */
+
+/* ── Mobile (< 600px) ── */
+@media (max-width: 599px) {
+  .scene {
+    padding: var(--space-md);
+  }
+
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .world-card {
+    min-width: unset;
+  }
+
+  .character-card {
+    min-width: 100px;
+    padding: var(--space-md);
+  }
+  .character-card .avatar {
+    font-size: 3rem;
+  }
+
+  .btn-lg {
+    padding: 14px 28px;
+    font-size: var(--fs-body);
+    min-height: 52px;
+  }
+
+  .answers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+  }
+
+  .answer-option {
+    padding: 12px 16px;
+    font-size: var(--fs-body);
+    min-height: 52px;
+  }
+
+  .question-visual {
+    font-size: 2.2rem;
+  }
+
+  .modal {
+    padding: var(--space-lg);
+    width: 92%;
+  }
+
+  .top-bar .stats {
+    gap: var(--space-sm);
+    font-size: var(--fs-small);
+  }
+
+  .stat-card {
+    padding: var(--space-md);
+  }
+
+  .floating-deco {
+    display: none;
+  }
+}
+
+/* ── Tablet (600px – 899px) ── */
+@media (min-width: 600px) and (max-width: 899px) {
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .answers-grid {
+    max-width: 450px;
+  }
+
+  .world-card {
+    min-width: 200px;
+  }
+}
+
+/* ── Desktop (>= 900px) ── */
+@media (min-width: 900px) {
+  .scene {
+    padding: var(--space-xl) var(--space-3xl);
+  }
+
+  .answers-grid {
+    max-width: 550px;
+  }
+}
+
+/* ── Touch device ── */
+@media (hover: none) {
+  .btn:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  .card:hover {
+    transform: none;
+    box-shadow: var(--shadow-md);
+  }
+  .answer-option:hover {
+    transform: none;
+    border-color: rgba(74,144,217,0.2);
+  }
+}
+
+/* ── Landscape mobile ── */
+@media (max-height: 500px) and (orientation: landscape) {
+  .scene {
+    padding: var(--space-sm) var(--space-md);
+    min-height: auto;
+  }
+  .question-visual {
+    font-size: 2rem;
+    margin: var(--space-sm) 0;
+  }
+}
+
+/* ── Prefers reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
